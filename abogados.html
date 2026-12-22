@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Antherios Abogados · Despacho preventivo para empresas</title>
+<meta name="description" content="Despacho preventivo para empresas en Aguascalientes. Defensa patronal, regularización laboral, contratos, cumplimiento antilavado, NOM, permisos municipales, arbitraje y registro de marcas. Seguridad, blindaje y protección para su operación.">
+<meta name="author" content="Antherios">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#5A1828">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235A1828'/%3E%3Cg fill='none' stroke='%23F5F0EA' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 50 L27 14 L46 50 L46 18'/%3E%3Cpath d='M38 14 L56 14'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --vino:#5A1828; --vino-2:#46111F; --salvia:#8FAE8C; --salvia-txt:#5F7D5C; --salvia-bg:#E6ECE2;
+  --lima:#C9DE6B; --crema:#F5F0EA; --papel:#FBF8F3; --tinta:#2A1016; --gris:#6E5A5F;
+  --display:'Bricolage Grotesque','Hanken Grotesk',system-ui,sans-serif;
+  --body:'Hanken Grotesk',system-ui,-apple-system,sans-serif;
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--crema);color:var(--tinta);-webkit-font-smoothing:antialiased;line-height:1.55}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+p{text-align:justify;hyphens:auto}
+
+/* Etiqueta propia: medio círculo */
+.chip{display:inline-flex;align-items:center;gap:10px;padding:6px 16px 6px 6px;border-radius:999px;font-weight:600;font-size:14px;color:var(--salvia-txt);background:rgba(143,174,140,.18)}
+.chip::before{content:"";width:22px;height:22px;border-radius:50%;border:2px solid currentColor;background:linear-gradient(90deg,currentColor 50%,transparent 50%);flex-shrink:0}
+.chip.claro{color:var(--lima);background:rgba(201,222,107,.12)}
+.chip.claro::before{background:linear-gradient(270deg,currentColor 50%,transparent 50%)}
+
+h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.02em;color:var(--vino)}
+h2{font-size:clamp(32px,4vw,52px);line-height:1}
+.subraya{position:relative;white-space:nowrap}
+.subraya::after{content:"";position:absolute;left:0;right:0;bottom:-.04em;height:.13em;background:var(--salvia);border-radius:99px;z-index:-1}
+
+.btn{display:inline-flex;align-items:center;gap:12px;padding:15px 24px;border-radius:999px;font-weight:600;font-size:16px;transition:transform .2s, box-shadow .2s}
+.btn svg{width:18px;height:18px}
+.btn:hover{transform:translateY(-2px)}
+.btn-vino{background:var(--vino);color:var(--crema);box-shadow:0 5px 0 var(--salvia)}
+.btn-vino:hover{box-shadow:0 8px 0 var(--salvia)}
+.btn-linea{border:2px solid var(--vino);color:var(--vino)}
+.btn-lima{background:var(--lima);color:var(--vino-2);box-shadow:0 5px 0 rgba(201,222,107,.35)}
+
+/* Encabezado */
+header{position:sticky;top:0;z-index:20;background:rgba(245,240,234,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(90,24,40,.08)}
+.barra{display:flex;align-items:center;justify-content:space-between;height:74px}
+.marca{display:flex;align-items:center;gap:12px;font-family:var(--display);font-weight:800;letter-spacing:4px;font-size:18px;color:var(--vino)}
+.marca svg{width:34px;height:34px}
+.marca small{font-family:var(--body);font-weight:600;letter-spacing:1px;font-size:13px;color:var(--salvia-txt);border-left:1.5px solid rgba(90,24,40,.2);padding-left:12px}
+nav{display:flex;align-items:center;gap:28px;font-weight:500;font-size:15px}
+nav a:not(.btn){position:relative}
+nav a:not(.btn):hover{color:var(--vino)}
+nav .btn{padding:10px 18px;font-size:14px}
+
+/* Portada */
+.hero{padding:64px 0 90px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(42px,5.4vw,78px);line-height:.98;margin:22px 0 24px}
+.hero p.lead{font-size:19px;color:var(--gris);max-width:540px}
+.acciones{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.foto-arco{position:relative;justify-self:end;width:min(470px,100%)}
+.foto-arco::before{content:"";position:absolute;width:78%;aspect-ratio:1;border-radius:50%;background:linear-gradient(90deg,var(--salvia) 50%,transparent 50%);left:-16%;bottom:-6%;z-index:0;opacity:.55}
+.foto-arco img{position:relative;z-index:1;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:999px 999px 28px 28px;box-shadow:0 30px 60px rgba(90,24,40,.18)}
+.dato{position:absolute;z-index:2;right:-18px;bottom:44px;background:var(--papel);border-radius:18px;padding:14px 18px;box-shadow:0 14px 30px rgba(42,16,22,.14);font-size:14px;max-width:230px}
+.dato b{display:block;font-family:var(--display);font-size:22px;color:var(--vino)}
+
+/* Servicios */
+.servicios{padding:96px 0;background:var(--papel)}
+.cabeza{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:48px}
+.cabeza p{max-width:430px;color:var(--gris)}
+.grid-serv{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.serv{background:var(--crema);border-radius:24px;padding:34px;display:grid;grid-template-columns:56px 1fr;gap:20px;align-items:start;transition:transform .25s, box-shadow .25s}
+.serv:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(90,24,40,.10)}
+.icono{width:56px;height:56px;border-radius:50%;background:var(--salvia-bg);display:grid;place-items:center}
+.icono svg{width:28px;height:28px;stroke:var(--vino);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.serv h3{font-size:24px;line-height:1.1;margin-bottom:10px}
+.serv p{color:var(--gris);font-size:16px}
+
+.pymes{padding:96px 0}
+.pymes .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.pymes h2{margin:16px 0 20px}
+.pymes p.intro{color:var(--gris);font-size:17px;margin-bottom:14px}
+.tamanos{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.tamanos span{font-size:13.5px;font-weight:600;color:var(--vino);border:1.5px solid rgba(90,24,40,.2);padding:7px 14px;border-radius:999px}
+.etapas{display:grid;gap:14px}
+.etapa{display:flex;gap:18px;align-items:flex-start;background:var(--papel);border-radius:22px;padding:24px 26px}
+.luna{width:44px;height:44px;border-radius:50%;border:3px solid var(--vino);flex-shrink:0}
+.luna.q1{background:conic-gradient(var(--salvia) 0 25%,transparent 25% 100%)}
+.luna.q2{background:conic-gradient(var(--salvia) 0 50%,transparent 50% 100%)}
+.luna.q3{background:var(--salvia)}
+.etapa h3{font-size:21px;margin-bottom:6px}
+.etapa p{color:var(--gris);font-size:15.5px}
+
+.metodo{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;position:relative}
+.paso{background:var(--crema);border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.paso h3{font-size:22px;line-height:1.1}
+.paso p{color:var(--gris);font-size:15.5px;text-align:left}
+.luna.q3a{background:conic-gradient(var(--salvia) 0 75%,transparent 75% 100%)}
+.resumen{display:flex;align-items:center;gap:14px;margin-top:26px;font-size:19px;color:var(--gris);text-align:left}
+.resumen b{color:var(--vino)}
+.resumen .luna{width:30px;height:30px}
+.areas-mas{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px}
+.areas-mas small{font-size:13.5px;color:var(--gris);margin-right:4px}
+.areas-mas span{font-size:13px;font-weight:600;color:var(--salvia-txt,#5F7D5C);border:1px solid rgba(143,174,140,.55);padding:6px 13px;border-radius:999px}
+.areas{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.areas span{font-size:14px;font-weight:600;color:var(--vino);background:var(--crema);padding:9px 16px;border-radius:999px}
+.sectores{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:22px}
+.sectores span{display:flex;align-items:center;gap:10px;font-size:14.5px;font-weight:600;color:var(--vino);background:var(--papel);padding:11px 14px;border-radius:14px}
+.sectores span::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--salvia);flex-shrink:0}
+/* Diagnósticos */
+.diag{padding:100px 0;background:var(--vino);color:var(--crema);position:relative;overflow:hidden}
+.diag::before{content:"";position:absolute;width:520px;aspect-ratio:1;border-radius:50%;right:-180px;top:-200px;background:linear-gradient(270deg,rgba(201,222,107,.12) 50%,transparent 50%)}
+.diag h2{color:var(--crema)}
+.diag h2 span{color:var(--lima)}
+.diag .cabeza p{color:rgba(245,240,234,.8)}
+.grid-diag{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;position:relative}
+.tarjeta{background:var(--crema);color:var(--tinta);border-radius:28px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s}
+.tarjeta:hover{transform:translateY(-5px)}
+.tarjeta img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.tarjeta .cuerpo{padding:30px 32px 34px;display:flex;flex-direction:column;gap:12px;flex:1}
+.tarjeta h3{font-size:28px;line-height:1.05}
+.tarjeta p{color:var(--gris)}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.meta span{font-size:13px;font-weight:600;color:var(--salvia-txt);background:var(--salvia-bg);padding:6px 12px;border-radius:999px}
+.tarjeta .btn{align-self:flex-start;margin-top:auto}
+.nota{position:relative;margin-top:26px;font-size:14px;color:rgba(245,240,234,.7);text-align:center}
+
+/* Nosotros */
+.nosotros{padding:100px 0}
+.nosotros .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+.foto-nos{position:relative}
+.foto-nos img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:28px 28px 999px 999px}
+.foto-nos::after{content:"";position:absolute;width:120px;aspect-ratio:1;border-radius:50%;border:3px solid var(--vino);background:linear-gradient(90deg,var(--salvia) 50%,var(--crema) 50%);left:-24px;bottom:40px}
+.nosotros h2{margin:18px 0 22px}
+.nosotros p{color:var(--gris);font-size:17px;margin-bottom:16px}
+.equipo{display:grid;gap:14px;margin:28px 0}
+.persona{display:flex;gap:16px;align-items:center;padding:14px 18px;border-radius:18px;background:var(--papel)}
+.inicial{width:46px;height:46px;border-radius:50%;background:var(--vino);color:var(--crema);display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:18px;flex-shrink:0}
+.persona b{display:block;color:var(--vino);font-size:16px}
+.persona div span{display:block;font-size:14px;color:var(--gris)}
+.persona div span.rol{color:var(--salvia-txt);font-weight:600;font-size:13.5px;margin:2px 0 3px}
+.cedulas{font-size:12.5px;color:#8A777C;letter-spacing:.2px}
+
+/* Puente a Legaltech */
+.puente{padding:0 0 100px}
+.puente .caja{background:var(--vino-2);border-radius:32px;padding:44px 48px;display:flex;justify-content:space-between;align-items:center;gap:32px;color:var(--crema);position:relative;overflow:hidden}
+.puente .caja::after{content:"";position:absolute;width:260px;aspect-ratio:1;border-radius:50%;left:-120px;bottom:-140px;background:linear-gradient(270deg,rgba(201,222,107,.18) 50%,transparent 50%)}
+.puente h3{color:var(--crema);font-size:30px;line-height:1.1;margin:12px 0 8px}
+.puente h3 span{color:var(--lima)}
+.puente p{color:rgba(245,240,234,.78);max-width:560px}
+
+/* Contacto */
+.contacto{background:var(--papel);padding:90px 0}
+.contacto .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.contacto h2{margin:16px 0 18px}
+.contacto p{color:var(--gris)}
+.datos{display:grid;gap:12px}
+.dato-c{display:flex;align-items:center;gap:16px;background:var(--crema);border-radius:20px;padding:18px 22px;transition:transform .2s}
+.dato-c:hover{transform:translateX(4px)}
+.dato-c .icono{width:48px;height:48px}
+.dato-c .icono svg{width:22px;height:22px}
+.dato-c small{display:block;font-size:12.5px;color:var(--salvia-txt);font-weight:600}
+.dato-c b{color:var(--vino);font-size:17px}
+
+footer{background:var(--vino);color:rgba(245,240,234,.7);font-size:13px;padding:28px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--lima)}
+
+.wa{position:fixed;right:20px;bottom:20px;z-index:30;width:58px;height:58px;border-radius:50%;background:var(--vino);display:grid;place-items:center;box-shadow:0 10px 26px rgba(42,16,22,.3);border:3px solid var(--salvia)}
+.wa svg{width:28px;height:28px;fill:var(--crema)}
+
+.corto{display:none}
+@media (max-width:1000px){.metodo{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:900px){
+  .largo{display:none}.corto{display:inline}
+  .serv{grid-template-columns:1fr}
+  .wa{display:none}
+  .wrap{padding:0 22px}
+  nav a:not(.btn){display:none}
+  .marca small{display:none}
+  .barra{height:64px}
+  .hero{padding:36px 0 64px}
+  .hero .wrap,.nosotros .wrap,.contacto .wrap,.pymes .wrap{grid-template-columns:1fr;gap:40px}
+  .pymes{padding:70px 0}
+  .hero p.lead{font-size:17px}
+  .foto-arco{justify-self:center;width:min(380px,90%)}
+  .dato{right:-8px}
+  .cabeza{flex-direction:column;align-items:flex-start;gap:14px;margin-bottom:32px}
+  .grid-serv,.grid-diag{grid-template-columns:1fr}
+  .serv{padding:26px;gap:14px}
+  .icono{width:48px;height:48px}
+  .servicios,.diag,.nosotros,.contacto{padding:70px 0}
+  .foto-nos{width:min(360px,88%);justify-self:center}
+  .foto-nos::after{width:76px;right:-12px;top:24px}
+  .puente{padding-bottom:70px}
+  .puente .caja{flex-direction:column;align-items:flex-start;padding:32px 26px}
+  .acciones .btn{flex:1 1 auto;justify-content:center}
+}
+@media (max-width:640px){p{text-align:left;hyphens:manual}.metodo{grid-template-columns:1fr}.sectores{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.resena{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:8px 16px 8px 12px;border-radius:999px;background:rgba(143,174,140,.14);color:var(--vino,#5A1828);font-size:14px;text-decoration:none;transition:background .2s}
+.resena:hover{background:rgba(143,174,140,.26)}
+.resena .est{color:#5F7D5C;letter-spacing:1px;font-size:15px}
+.resena b{font-weight:700}
+.resena small{color:var(--gris);font-size:13px}
+.clientes{padding:0 0 96px}
+.clientes .caja{background:var(--papel);border-radius:28px;padding:44px 48px}
+.clientes .top{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;margin-bottom:28px}
+.clientes h2{font-size:clamp(26px,3vw,36px);margin-top:14px}
+.clientes .top p{color:var(--gris);max-width:420px;text-align:justify}
+.lista-clientes{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.lista-clientes span{font-family:var(--display);font-weight:800;font-size:17px;color:var(--vino);padding:12px 20px;border-radius:999px;border:1.5px solid rgba(90,24,40,.14);background:var(--crema)}
+.lista-clientes span small{display:block;font-family:var(--body);font-weight:600;font-size:12px;color:var(--salvia-txt);margin-top:2px}
+@media (max-width:860px){.clientes{padding-bottom:70px}.clientes .caja{padding:30px 22px}.clientes .top{flex-direction:column;align-items:flex-start}.clientes .top p{text-align:left}.lista-clientes span{font-size:15px;padding:10px 16px}}
+
+.giros{display:grid!important;align-items:start!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:16px!important;margin-top:56px}
+.giro{margin:0}
+.giro img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px;display:block}
+.giro figcaption{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:14px;font-weight:600;color:var(--vino)}
+.giro figcaption::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--salvia);flex-shrink:0}
+@media (max-width:1000px){.giros{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media (max-width:640px){.giros{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important;margin-top:36px}.giro figcaption{font-size:13px}}
+
+.en-planta{margin:48px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.en-planta figure{margin:0}
+.en-planta img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:24px;display:block}
+.en-planta figcaption{display:flex;align-items:center;gap:12px;margin-top:14px;font-size:15px;color:var(--gris)}
+@media (max-width:760px){.en-planta{grid-template-columns:1fr}.en-planta img{aspect-ratio:4/3;border-radius:20px}}
+
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .rv.vis{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap barra">
+    <a class="marca" href="/" aria-label="Antherios, inicio">
+      <svg viewBox="16 8 186 180" aria-hidden="true"><g fill="none" stroke="#5A1828" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path d="M30 150 L86 20 L156 150 L156 34"/><path d="M56 104 L80 104"/><path d="M126 20 L186 20"/></g><path d="M30 174 L158 174" stroke="#8FAE8C" stroke-width="12" stroke-linecap="round"/><circle cx="182" cy="174" r="8" fill="#C9DE6B"/></svg>
+      ANTHERIOS <small>Abogados</small>
+    </a>
+    <nav>
+      <a href="#servicios">Cómo trabajamos</a>
+      <a href="#pymes">PyMEs</a>
+      <a href="#diagnosticos">Diagnósticos</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#clientes">Clientes</a>
+      <a href="#contacto">Contacto</a>
+      <a class="btn btn-vino nav-cta" href="https://wa.me/524494251128" target="_blank" rel="noopener"><span class="largo">Hablar con un abogado</span><span class="corto">WhatsApp</span></a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="chip">Despacho preventivo para empresas</span>
+        <h1>Blindamos su empresa <span class="subraya">antes</span> del conflicto.</h1>
+        <p class="lead">Prevenimos, regularizamos y, cuando hace falta, defendemos. Le damos a su empresa la seguridad jurídica para operar y crecer sin sorpresas ante trabajadores, autoridades o clientes.</p>
+        <div class="acciones">
+          <a class="btn btn-vino" href="https://wa.me/524494251128" target="_blank" rel="noopener">Hablar con un abogado
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-linea" href="#diagnosticos">Diagnóstico gratuito</a>
+        </div>
+      </div>
+      <figure class="foto-arco">
+        <img src="/hero-sala-2.jpg" alt="Junta de trabajo en la sala del despacho" width="880" height="1100">
+        <figcaption class="dato"><b>Aguascalientes</b>Oficina en Torre Plaza Bosques, cerca de su empresa.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="servicios" id="servicios">
+    <div class="wrap">
+      <div class="cabeza">
+        <div><span class="chip">Cómo trabajamos</span><h2 style="margin-top:16px">Cada empresa necesita algo distinto.</h2></div>
+        <p>Conocemos la industria en México: cada giro tiene su propia regulación y cada empresa vive un momento diferente. Unas se están constituyendo, otras están creciendo y otras ya enfrentan un problema. Por eso no trabajamos con paquetes, sino a la medida.</p>
+      </div>
+      <div class="metodo">
+        <article class="paso"><span class="luna q1" aria-hidden="true"></span><h3>Diagnóstico</h3><p>Revisamos la situación real de su empresa y dónde está expuesta.</p></article>
+        <article class="paso"><span class="luna q2" aria-hidden="true"></span><h3>Resultado</h3><p>Le entregamos un panorama claro de riesgos y prioridades.</p></article>
+        <article class="paso"><span class="luna q3a" aria-hidden="true"></span><h3>Plan con calendario</h3><p>Acciones concretas, ordenadas en un calendario específico para su empresa.</p></article>
+        <article class="paso"><span class="luna q3" aria-hidden="true"></span><h3>Acompañamiento</h3><p>Ejecutamos el plan con usted y, si llega un conflicto, lo defendemos.</p></article>
+      </div>
+      <div class="areas"><span>Defensa patronal</span><span>Regularización laboral</span><span>Contratos que protegen</span><span>Cumplimiento antilavado</span><span>Constitución de empresas</span></div>
+      <div class="areas-mas"><small>También le acompañamos en</small><span>Regulación federal y NOM</span><span>Permisos y reglamentos municipales</span><span>Arbitraje</span><span>Trámites migratorios de su personal</span><span>Registro de marcas</span></div>
+      <p class="resumen"><span class="luna q3" aria-hidden="true"></span><span>Todo se traduce en lo mismo: <b>tranquilidad para usted y seguridad para su empresa.</b></span></p>
+      <div class="en-planta">
+        <figure><img src="/recorrido-planta.jpg" alt="Abogados del despacho recorriendo la planta con el dueño y el encargado de producción" width="1400" height="788" loading="lazy"><figcaption><span class="luna q2" aria-hidden="true"></span>Recorremos su operación en el lugar, con usted y su equipo.</figcaption></figure>
+        <figure><img src="/capacitacion-planta.jpg" alt="Abogado del despacho dando una capacitación a trabajadores en la planta" width="1400" height="788" loading="lazy"><figcaption><span class="luna q3" aria-hidden="true"></span>Explicamos a su personal sus derechos y obligaciones, en su lenguaje.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="pymes" id="pymes">
+    <div class="wrap">
+      <div>
+        <span class="chip">Empresas de todos los tamaños</span>
+        <h2>Su empresa crece. Sus bases, también.</h2>
+        <p class="intro">Atendemos empresas de cualquier tamaño y giro. Con las pequeñas y medianas vamos un paso más allá: las acompañamos desde la estructura para que crezcan sobre bases legales firmes, sin cargar riesgos que después cuestan caro.</p>
+        <p class="intro">Ya sea que esté por constituir su empresa, que esté creciendo o que tenga un problema encima, aquí encontrará a alguien que entiende su giro.</p>
+      </div>
+      <div class="etapas">
+        <article class="etapa"><span class="luna q1" aria-hidden="true"></span><div><h3>Ordenar</h3><p>Contratos, expedientes, permisos y registros en regla desde el principio.</p></div></article>
+        <article class="etapa"><span class="luna q2" aria-hidden="true"></span><div><h3>Proteger</h3><p>Políticas internas y blindaje frente a riesgos laborales, comerciales y regulatorios.</p></div></article>
+        <article class="etapa"><span class="luna q3" aria-hidden="true"></span><div><h3>Crecer</h3><p>Acompañamiento mensual mientras su empresa contrata, abre sucursales o cierra nuevos negocios.</p></div></article>
+      </div>
+    </div>
+    <div class="wrap giros">
+      <figure class="giro"><img src="/giro2-escuelas.jpg" alt="Escuelas y colegios" width="600" height="450" loading="lazy"><figcaption>Escuelas y colegios</figcaption></figure>
+      <figure class="giro"><img src="/giro2-clinicas.jpg" alt="Clínicas y consultorios" width="600" height="450" loading="lazy"><figcaption>Clínicas y consultorios</figcaption></figure>
+      <figure class="giro"><img src="/giro2-manufactura.jpg" alt="Manufactura e industria" width="600" height="450" loading="lazy"><figcaption>Manufactura e industria</figcaption></figure>
+      <figure class="giro"><img src="/giro2-construccion.jpg" alt="Construcción e inmobiliario" width="600" height="450" loading="lazy"><figcaption>Construcción e inmobiliario</figcaption></figure>
+      <figure class="giro"><img src="/giro2-comercio.jpg" alt="Comercio y alimentos" width="600" height="450" loading="lazy"><figcaption>Comercio y alimentos</figcaption></figure>
+      <figure class="giro"><img src="/giro2-transporte.jpg" alt="Servicios y transporte" width="600" height="450" loading="lazy"><figcaption>Servicios y transporte</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="diag" id="diagnosticos">
+    <div class="wrap">
+      <div class="cabeza">
+        <div><span class="chip claro">Diagnósticos gratuitos</span><h2 style="margin-top:16px">Sepa hoy dónde está <span>expuesta</span> su empresa.</h2></div>
+        <p>Responda unas preguntas y obtenga un resultado claro de su nivel de cumplimiento. Son gratuitos, no piden registro ni datos personales; si lo necesita, lo revisamos juntos.</p>
+      </div>
+      <div class="grid-diag">
+        <article class="tarjeta">
+          <img src="/diagnostico-laboral-2.jpg" alt="Personal de una empresa en su lugar de trabajo" width="1200" height="675" loading="lazy">
+          <div class="cuerpo">
+            <h3>Chequeo laboral de 15 puntos</h3>
+            <p>Contratos, expedientes, reglamento interior, comisiones mixtas, NOM-035, capacitación y más. Al final sabrá si su empresa está lista para una inspección.</p>
+            <div class="meta"><span>Gratuito</span><span>Sin registro</span><span>Resultado por nivel</span></div>
+            <a class="btn btn-vino" href="https://axislegalags.com/estructura-y-regularizacion-laboral-para-empresas" target="_blank" rel="noopener">Hacer el chequeo
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+        <article class="tarjeta">
+          <img src="/diagnostico-antilavado.jpg" alt="Revisión de documentos de una empresa" width="1200" height="675" loading="lazy">
+          <div class="cuerpo">
+            <h3>Diagnóstico de Ley Antilavado</h3>
+            <p>Descubra si su actividad se considera vulnerable, si rebasa los umbrales que obligan a dar avisos y qué le falta para cumplir.</p>
+            <div class="meta"><span>Gratuito</span><span>Sin registro</span><span>Reporte en PDF</span></div>
+            <a class="btn btn-vino" href="https://axislegalags.com/ley-antilavado-aguascalientes" target="_blank" rel="noopener">Hacer el diagnóstico
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+      </div>
+      <p class="nota">Los diagnósticos son orientativos y no sustituyen la revisión de un abogado.</p>
+    </div>
+  </section>
+
+  <section class="nosotros" id="nosotros">
+    <div class="wrap">
+      <figure class="foto-nos"><img src="/equipo-sala-3.jpg" alt="Sesión de trabajo en la sala de juntas del despacho" width="900" height="900"></figure>
+      <div>
+        <span class="chip">Quiénes somos</span>
+        <h2>Abogados que trabajan del lado de la empresa.</h2>
+        <p>No nos quedamos en el enfoque tradicional de llegar cuando el conflicto ya existe. El derecho evoluciona y nosotros con él: construimos las bases jurídicas de su empresa, una estructura en la que, si un peldaño falla, no se vienen abajo los demás.</p>
+        <p>Trabajando con empresas descubrimos que muchas no cuentan con los requisitos básicos que hoy piden un crédito, un cliente grande o una autoridad. Nosotros nos encargamos de lo legal para que usted se encargue de lo suyo: hacer crecer su negocio.</p>
+        <div class="equipo">
+          <div class="persona"><span class="inicial">IA</span><div><b>Javier Iván Acuña López</b><span class="rol">Socio · Innovación tecnológica, litigio y prevención</span><span>Dirige el desarrollo de Antherios Legaltech y la estrategia de cada asunto.</span></div></div>
+          <div class="persona"><span class="inicial">MH</span><div><b>Marco Aurelio Hernández Parada</b><span class="rol">Socio · Corporativo, contratos y cumplimiento</span><span>Diseña la estructura societaria y contractual que protege a la empresa.</span></div></div>
+          <div class="persona"><span class="inicial">LG</span><div><b>Lixandro Fabián Gutiérrez Ortiz</b><span class="rol">Socio · Laboral, regularización y defensa patronal</span><span>Ordena la relación laboral y defiende a la empresa ante conflictos e inspecciones.</span></div></div>
+        </div>
+        <p class="cedulas">Cédulas profesionales 12878227 · 12407260 · 15760314 · B-000890 · Atención en español e inglés</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="clientes" id="clientes">
+    <div class="wrap">
+      <div class="caja">
+        <div class="top">
+          <div><span class="chip">Clientes</span><h2>Empresas que confían en nosotros.</h2></div>
+          <p>Industria, comercio, construcción e inmobiliario. Empresas que ya trabajan con bases legales firmes.</p>
+        </div>
+        <div class="lista-clientes">
+          <span>Nueva Wal-Mart de México<small>En el estado de Aguascalientes</small></span>
+          <span>Importep</span>
+          <span>Llantas Market</span>
+          <span>Inmobiliaria Industrial Camos</span>
+          <span>Desarrolladora Industrial SAMAC</span>
+          <span>ISITECH</span>
+          <span>Impulso Empresarial La Piedra del Tesoro</span>
+        </div>
+        <!-- PENDIENTE: poner el enlace del perfil de Google de Antherios en href cuando el perfil ya tenga el nombre nuevo -->
+        <a class="resena" id="resena-google" href="#" target="_blank" rel="noopener">
+          <span class="est" aria-hidden="true">★★★★★</span>
+          <span><b data-calif>4.9</b> en Google <small>· opiniones de nuestros clientes</small></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="puente">
+    <div class="wrap">
+      <div class="caja">
+        <div style="position:relative;z-index:1">
+          <span class="chip claro">Tecnología legal</span>
+          <h3>Su cumplimiento, al día con <span>Antherios Legaltech</span>.</h3>
+          <p>Registro de jornada, expedientes y alertas en una plataforma creada por este mismo despacho.</p>
+        </div>
+        <a class="btn btn-lima" href="/legaltech" style="position:relative;z-index:1">Conocer la plataforma
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contacto" id="contacto">
+    <div class="wrap">
+      <div>
+        <span class="chip">Contacto</span>
+        <h2>Hablemos de su empresa.</h2>
+        <p>Cuéntenos qué necesita. La primera conversación no genera honorarios y le diremos con claridad si podemos ayudarle. Si su empresa opera fuera del estado, también podemos atenderla.</p>
+      </div>
+      <div class="datos">
+        <a class="dato-c" href="https://wa.me/524494251128" target="_blank" rel="noopener"><span class="icono"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-3.9A8 8 0 1112 20a8 8 0 01-4.1-1.1z"/></svg></span><div><small>WhatsApp</small><b>449 425 11 28</b></div></a>
+        <a class="dato-c" href="mailto:contacto@antherios.com"><span class="icono"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><div><small>Correo</small><b>contacto@antherios.com</b></div></a>
+        <a class="dato-c" href="https://maps.google.com/?q=Torre+Plaza+Bosques+Aguascalientes" target="_blank" rel="noopener"><span class="icono"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><small>Oficina</small><b>Torre Plaza Bosques, Int. 909, Aguascalientes</b></div></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Antherios Abogados. Todos los derechos reservados.</span>
+    <span><a href="/">Inicio</a> · <a href="#servicios">Cómo trabajamos</a> · <a href="#contacto">Contacto</a></span>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/524494251128" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7a11.6 11.6 0 01-4.5-4c-.3-.5-1.1-1.5-1.1-2.8s.7-2 1-2.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.1-.3.3-.1.6a8.3 8.3 0 001.5 1.9 7.5 7.5 0 002.2 1.4c.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3a2.3 2.3 0 01-.2 1.2z"/></svg>
+</a>
+<script>
+(function(){if(!('IntersectionObserver' in window))return;if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+document.documentElement.classList.add('js');
+var sel='main section:not(.hero) h2, main section:not(.hero) .chip, .paso, .uso, .giro, .persona, .en-planta figure, .mod, .plan, .tarjeta-diag, .diag article, .caja, .chat, .etapa';
+var els=[].slice.call(document.querySelectorAll(sel));
+els.forEach(function(e,i){e.classList.add('rv');});
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){var e=en.target;var sib=[].slice.call(e.parentNode.children).filter(function(x){return x.classList.contains('rv')});var k=sib.indexOf(e);e.style.transitionDelay=(Math.min(k,5)*90)+'ms';e.classList.add('vis');io.unobserve(e);}});},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+els.forEach(function(e){io.observe(e)});})();
+</script>
+<script>(function(){fetch('/api/resenas').then(function(r){return r.ok?r.json():null}).then(function(d){if(!d||!d.rating)return;var a=document.getElementById('resena-google');if(!a)return;a.querySelector('[data-calif]').textContent=Number(d.rating).toFixed(1);if(d.total){a.querySelector('small').textContent='· '+d.total+' opiniones de nuestros clientes'}}).catch(function(){})})();</script>
+</body>
+</html>
