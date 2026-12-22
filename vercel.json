@@ -2,17 +2,60 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/estructura-y-regularizacion-laboral", "destination": "/estructura-y-regularizacion-laboral-para-empresas", "permanent": true },
-    { "source": "/despacho-legal-en-aguascalientes", "destination": "/#nosotros", "permanent": true },
-    { "source": "/nosotros-axis-legal", "destination": "/#nosotros", "permanent": true },
-    { "source": "/servicios-legales-para-empresas-aguascalientes", "destination": "/#servicios", "permanent": true },
-    { "source": "/estrategia-legal-empresarial-en-aguascalientes", "destination": "/#servicios", "permanent": true },
-    { "source": "/asesoria-legal-por-industria-en-aguascalientes-pymes", "destination": "/#pymes", "permanent": true },
-    { "source": "/legaltech-en-aguascalientes-plataforma-digital-de-gestion-empresarial-aguascalientes", "destination": "https://axislegaltech.mx", "permanent": true },
-    { "source": "/legaltech-en-aguascalientes-plataforma-digital-de-gestion-empresarial-hecha-en-aguascalientes", "destination": "https://axislegaltech.mx", "permanent": true },
-    { "source": "/preguntas-legales-para-empresas-en-mexico", "destination": "/", "permanent": true },
-    { "source": "/aviso-privacidad", "destination": "/aviso-de-privacidad", "permanent": true },
-    { "source": "/en", "destination": "/", "permanent": false },
-    { "source": "/en/:path*", "destination": "/", "permanent": false }
+    {
+      "source": "/estructura-y-regularizacion-laboral",
+      "destination": "/estructura-y-regularizacion-laboral-para-empresas",
+      "permanent": true
+    },
+    {
+      "source": "/despacho-legal-en-aguascalientes",
+      "destination": "/#nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/nosotros-axis-legal",
+      "destination": "/#nosotros",
+      "permanent": true
+    },
+    {
+      "source": "/servicios-legales-para-empresas-aguascalientes",
+      "destination": "/#servicios",
+      "permanent": true
+    },
+    {
+      "source": "/estrategia-legal-empresarial-en-aguascalientes",
+      "destination": "/#servicios",
+      "permanent": true
+    },
+    {
+      "source": "/asesoria-legal-por-industria-en-aguascalientes-pymes",
+      "destination": "/#pymes",
+      "permanent": true
+    },
+    {
+      "source": "/legaltech-en-aguascalientes-plataforma-digital-de-gestion-empresarial-aguascalientes",
+      "destination": "https://axislegaltech.mx",
+      "permanent": true
+    },
+    {
+      "source": "/legaltech-en-aguascalientes-plataforma-digital-de-gestion-empresarial-hecha-en-aguascalientes",
+      "destination": "https://axislegaltech.mx",
+      "permanent": true
+    },
+    {
+      "source": "/preguntas-legales-para-empresas-en-mexico",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/aviso-privacidad",
+      "destination": "/aviso-de-privacidad",
+      "permanent": true
+    },
+    {
+      "source": "/en/:path+",
+      "destination": "/en",
+      "permanent": false
+    }
   ]
 }
