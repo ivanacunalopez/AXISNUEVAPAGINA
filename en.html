@@ -269,6 +269,16 @@ nav .btn{white-space:nowrap}
 .indice{display:inline-block;margin-top:12px;font-size:14.5px;line-height:1.45;color:rgba(247,245,240,.78);text-decoration:none;position:relative;z-index:1}
 .indice b{color:#F7F5F0;font-weight:700}
 .indice u{color:#E3C77F;text-underline-offset:3px;white-space:nowrap}
+.rapidos{display:none}
+@media (max-width:900px){
+  .rapidos{display:flex;gap:8px;overflow-x:auto;padding:0 22px 11px;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+  .rapidos::-webkit-scrollbar{display:none}
+  .rapidos a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:40px;padding:0 15px;border-radius:999px;border:1.5px solid rgba(28,43,74,.22);color:var(--vino);font-weight:600;font-size:14px;white-space:nowrap}
+  .rapidos a.d{background:#F0E6CF;border-color:var(--salvia)}
+  .rapidos a:active{background:var(--vino);color:var(--crema)}
+  html{scroll-padding-top:118px}
+}
+@media (max-width:360px){.rapidos{padding-left:16px;padding-right:16px}}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BET80V2821"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-BET80V2821');</script>
@@ -292,6 +302,15 @@ nav .btn{white-space:nowrap}
       <a class="idioma" href="/" hreflang="es" lang="es" aria-label="Versión en español">ES</a>
       <a class="btn btn-vino nav-cta" href="https://wa.me/524494251128?text=Hello%2C%20I%20would%20like%20to%20talk%20to%20a%20lawyer%20about%20my%20company%20in%20Mexico." target="_blank" rel="noopener"><span class="largo">Talk to a lawyer</span><span class="corto">WhatsApp</span></a>
     </nav>
+  </div>
+  <div class="rapidos" role="navigation" aria-label="Quick links">
+    <a class="d" href="/estructura-y-regularizacion-laboral-para-empresas#chequeo">Labor check</a>
+    <a class="d" href="/ley-antilavado-aguascalientes#chequeo">AML assessment</a>
+    <a href="#servicios">How we work</a>
+    <a href="#pymes">Growing companies</a>
+    <a href="#nosotros">About us</a>
+    <a href="#clientes">Clients</a>
+    <a href="#contacto">Contact</a>
   </div>
 </header>
 

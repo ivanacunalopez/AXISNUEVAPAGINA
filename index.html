@@ -269,6 +269,16 @@ nav .btn{white-space:nowrap}
 .indice{display:inline-block;margin-top:12px;font-size:14.5px;line-height:1.45;color:rgba(247,245,240,.78);text-decoration:none;position:relative;z-index:1}
 .indice b{color:#F7F5F0;font-weight:700}
 .indice u{color:#E3C77F;text-underline-offset:3px;white-space:nowrap}
+.rapidos{display:none}
+@media (max-width:900px){
+  .rapidos{display:flex;gap:8px;overflow-x:auto;padding:0 22px 11px;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+  .rapidos::-webkit-scrollbar{display:none}
+  .rapidos a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:40px;padding:0 15px;border-radius:999px;border:1.5px solid rgba(28,43,74,.22);color:var(--vino);font-weight:600;font-size:14px;white-space:nowrap}
+  .rapidos a.d{background:#F0E6CF;border-color:var(--salvia)}
+  .rapidos a:active{background:var(--vino);color:var(--crema)}
+  html{scroll-padding-top:118px}
+}
+@media (max-width:360px){.rapidos{padding-left:16px;padding-right:16px}}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-BET80V2821"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-BET80V2821');</script>
@@ -292,6 +302,15 @@ nav .btn{white-space:nowrap}
       <a class="idioma" href="/en" hreflang="en" lang="en" aria-label="English version">EN</a>
       <a class="btn btn-vino nav-cta" href="https://wa.me/524494251128" target="_blank" rel="noopener"><span class="largo">Hablar con un abogado</span><span class="corto">WhatsApp</span></a>
     </nav>
+  </div>
+  <div class="rapidos" role="navigation" aria-label="Accesos rápidos">
+    <a class="d" href="/estructura-y-regularizacion-laboral-para-empresas#chequeo">Chequeo laboral</a>
+    <a class="d" href="/ley-antilavado-aguascalientes#chequeo">Antilavado</a>
+    <a href="#servicios">Cómo trabajamos</a>
+    <a href="#pymes">PyMEs</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#clientes">Clientes</a>
+    <a href="#contacto">Contacto</a>
   </div>
 </header>
 
